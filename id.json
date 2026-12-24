@@ -349,9 +349,9 @@
 				"zambia": "Zambia",
 				"zimbabwe": "Zimbabwe"
 			},
-			"MISSING-captcha_failed": "Could not verify you're human, please try again",
-			"MISSING-captcha_not_ready": "Please wait a moment for the captcha to finish, then try again",
-			"MISSING-unexpected_error": "An unexpected error occurred, please try again later"
+			"captcha_failed": "Verifikasi manusia gagal, silakan coba lagi",
+			"captcha_not_ready": "Silakan tunggu sampai CAPTCHA selesai, kemudian coba lagi",
+			"unexpected_error": "Terjadi Kesalahan tak terduga, silakan coba lagi"
 		},
 		"guest_account": {
 			"title": "Akun Tamu",
@@ -804,8 +804,8 @@
 						"title": "Perbarui Gagal",
 						"message": "Terjadi kesalahan ketika menyimpan pengaturan. Coba lagi"
 					},
-					"MISSING-invite_guest_title": "Can't Invite Guest",
-					"MISSING-invite_guest_message": "_NAME_ is using a guest account, and guest accounts can't join custom AMQdles"
+					"invite_guest_title": "Tidak dapat mengundang pemain dengan akun Tamu",
+					"invite_guest_message": "_NAME_ sedang menggunakan akun Tamu, sedangkan akun Tamu tidak dapat bergabung ke AMQdles kustom"
 				},
 				"name_label": "Nama",
 				"name_placeholder": "Nama AMQdle",
@@ -1103,15 +1103,15 @@
 		"world_cup": {
 			"name": {
 				"participant": "Partisipan World Cup _YEAR_ ",
-				"MISSING-top8": "World Cup _YEAR_ Top 8",
-				"MISSING-top3": "World Cup _YEAR_ Top 3",
-				"MISSING-winner": "World Cup _YEAR_ Winner"
+				"top8": "Top 8 di World Cup _YEAR_",
+				"top3": "Top 3 di World Cup _YEAR_",
+				"winner": "Pemenang World Cup _YEAR_"
 			},
 			"description": {
 				"participant": "Berpartisipasi di Turnamen World Cup _YEAR_ ",
-				"MISSING-top8": "Got Top 8 in the World Cup _YEAR_ tournament",
-				"MISSING-top3": "Got Top 3 in the World Cup _YEAR_ tournament",
-				"MISSING-winner": "Won the World Cup _YEAR_ tournament"
+				"top8": "Mendapat Posisi Top 8 di Turnamen World Cup _YEAR_",
+				"top3": "Mendapat Posisi Top 3 di Turnamen World Cup _YEAR_",
+				"winner": "Memenangkan Turnamen World Cup _YEAR_"
 			}
 		}
 	},
@@ -1687,13 +1687,13 @@
 			"total": "Total",
 			"gift_message_placeholder": "Tinggalkan pesan (opsional)",
 			"background_promo": {
-				"MISSING-title": "_NAME_ Promo",
+				"title": "Promo _NAME_",
 				"season_names": {
-					"MISSING-christmas": "Christmas"
+					"christmas": "Natal"
 				},
-				"MISSING-description": "Guranteed on _NAME_ 10 rolls",
-				"MISSING-ends_in": "Ends in _NUMBER_ days",
-				"MISSING-extended_description": "To celebrate _NAME_, 10 rolls using avatar tokens for _NAME2_ is guranteed to include this years _NAME3_ background (if not already unlocked)."
+				"description": "_NAME_ Dijamin dalam 10 roll ",
+				"ends_in": "Berakhir dalam _NUMBER_ Hari",
+				"extended_description": "Dalam rangka merayakan _NAME_, 10 roll menggunakan Token Avatar untuk _NAME2_ dijamin mendapatkan background _NAME3_ tahun ini (Jika belum terbuka)."
 			}
 		},
 		"avatar_tokens": {
@@ -1806,7 +1806,7 @@
 		},
 		"shiina": {
 			"standard": "Shiina waktu kecil sering nonton idol di TV, dan sejak itu dia bermimpi jadi salah satunya. Mimpinya mulai jadi kenyataan begitu ia masuk SMA dan berhasil mendapatkan pekerjaan sebagai idol lokal di kotanya.",
-			"MISSING-water_princess": "Shiina was scouted to perform a unique concert that felt magical. What she didn’t know was that it was actual magic cast by Miyu, who was helping a tribe of water spirits in need of a songstress water princess."
+			"water_princess": "Shiina dilirik untuk tampil di konser unik yang terasa sangat ajaib. Yang Shiina tidak tahu, bahwa rasa ajaib tersebut berasal dari sihir yang dirapalkan Miyu, yang sedang membantu suku roh air yang membutuhkan seorang Putri Tirta"
 		},
 		"mizuki": {
 			"standard": "Mizuki bekerja sebagai miko di sebuah kuil yang selalu ramai dikunjungi, membagikan berkah pada para pengunjung. Aneh saja, berkat yang ia berikan sering malah balik menguntungkan dirinya. Komugi juga sering mampir, kesal karena kuil Mizuki yang populer membuat kuil tempat Komugi berada makin terlupakan.",
@@ -1983,7 +1983,7 @@
 			"standard": "Awalnya, Nyaka merupakan unit pendukung otonom. Namun, setelah memperoleh kesadaran diri, ia meninggalkan peran tersebut dan memulai petualangan untuk menjelajahi alam semesta. Kini, ia bekerja bersama Hinase sebagai pendukungnya selama menjalankan berbagai operasi."
 		},
 		"tetsuro": {
-			"MISSING-standard": "Tetsuro always had a strong sense of justice and a short temper. This often landed him in trouble with authorities, from beating up bullies in school to delinquents in town. Because of this Tetsuro drifts from town to town taking on odd jobs."
+			"standard": "Tetsuro selalu memiliki rasa keadilan yang kuat dan berdarah panas. Karenanya, ia selalu dihujani masalah dengan pihak berwenang, mulai dari menghajar pembully di sekolahnya, hingga preman di kota. Maka itu, Tetsuro sering berpindah dari kota ke kota untuk mencari pekerjaan serabutan"
 		}
 	},
 	"song_library": {
@@ -6634,7 +6634,7 @@
 			},
 			"reward_claimed": "Hadiah Diklaim!",
 			"error_claiming_rewards": "Kesalahan saat Mengklaim Hadiah",
-			"unexpected_error": "Kesalahan tak terduga, Silahkan Tutup Jendela Ini dan Coba Lagi",
+			"unexpected_error": "Terjadi Kesalahan tak terduga, Silahkan Tutup Jendela Ini dan Coba Lagi",
 			"already_claimed": "Hadiah telah diklaim",
 			"platform_already_claimed": "Hadiah telah diklaim oleh akun _NAME_",
 			"discord_not_linked": "Belum berada di server Discord. Untuk mengklaim hadiah, pastikan anda bergabung dengan _LINK_ Discord Anime Music Quiz _LINK_ lalu coba lagi",
@@ -6926,7 +6926,7 @@
 		}
 	},
 	"site": {
-		"MISSING-title": "AMQ - Anime Music Quiz",
-		"MISSING-description": "The #1 Anime Music Quiz game, play solo or with friends for free and explore an unlimited number of quizzes built from your anime lists."
+		"title": "AMQ - Anime Music Quiz",
+		"description": "Game Kuis Lagu Anime #1. Mainkan solo atau dengan teman secara gratis dan jelajahi ribuan kuis-kuis yang dibuat dari daftar tonton Anime-mu."
 	}
 }
