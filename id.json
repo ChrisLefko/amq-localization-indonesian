@@ -805,7 +805,7 @@
 						"message": "Terjadi kesalahan ketika menyimpan pengaturan. Coba lagi"
 					},
 					"invite_guest_title": "Tidak dapat mengundang pemain dengan akun Tamu",
-					"invite_guest_message": "_NAME_ sedang menggunakan akun Tamu, sedangkan akun Tamu tidak dapat bergabung ke AMQdles kustom"
+					"invite_guest_message": "_NAME_ sedang menggunakan akun Tamu, sedangkan akun Tamu tidak dapat bergabung ke AMQdle kustom"
 				},
 				"name_label": "Nama",
 				"name_placeholder": "Nama AMQdle",
