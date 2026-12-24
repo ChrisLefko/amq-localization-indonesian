@@ -348,7 +348,10 @@
 				"yemen": "Yaman",
 				"zambia": "Zambia",
 				"zimbabwe": "Zimbabwe"
-			}
+			},
+			"MISSING-captcha_failed": "Could not verify you're human, please try again",
+			"MISSING-captcha_not_ready": "Please wait a moment for the captcha to finish, then try again",
+			"MISSING-unexpected_error": "An unexpected error occurred, please try again later"
 		},
 		"guest_account": {
 			"title": "Akun Tamu",
@@ -800,7 +803,9 @@
 					"setting_update_failed": {
 						"title": "Perbarui Gagal",
 						"message": "Terjadi kesalahan ketika menyimpan pengaturan. Coba lagi"
-					}
+					},
+					"MISSING-invite_guest_title": "Can't Invite Guest",
+					"MISSING-invite_guest_message": "_NAME_ is using a guest account, and guest accounts can't join custom AMQdles"
 				},
 				"name_label": "Nama",
 				"name_placeholder": "Nama AMQdle",
@@ -1097,10 +1102,16 @@
 		},
 		"world_cup": {
 			"name": {
-				"participant": "Partisipan World Cup _YEAR_ "
+				"participant": "Partisipan World Cup _YEAR_ ",
+				"MISSING-top8": "World Cup _YEAR_ Top 8",
+				"MISSING-top3": "World Cup _YEAR_ Top 3",
+				"MISSING-winner": "World Cup _YEAR_ Winner"
 			},
 			"description": {
-				"participant": "Berpartisipasi di Turnamen World Cup _YEAR_ "
+				"participant": "Berpartisipasi di Turnamen World Cup _YEAR_ ",
+				"MISSING-top8": "Got Top 8 in the World Cup _YEAR_ tournament",
+				"MISSING-top3": "Got Top 3 in the World Cup _YEAR_ tournament",
+				"MISSING-winner": "Won the World Cup _YEAR_ tournament"
 			}
 		}
 	},
@@ -1674,7 +1685,16 @@
 			"subtotal": "Subtotal",
 			"sales_tax": "Pajak Penjualan",
 			"total": "Total",
-			"gift_message_placeholder": "Tinggalkan pesan (opsional)"
+			"gift_message_placeholder": "Tinggalkan pesan (opsional)",
+			"background_promo": {
+				"MISSING-title": "_NAME_ Promo",
+				"season_names": {
+					"MISSING-christmas": "Christmas"
+				},
+				"MISSING-description": "Guranteed on _NAME_ 10 rolls",
+				"MISSING-ends_in": "Ends in _NUMBER_ days",
+				"MISSING-extended_description": "To celebrate _NAME_, 10 rolls using avatar tokens for _NAME2_ is guranteed to include this years _NAME3_ background (if not already unlocked)."
+			}
 		},
 		"avatar_tokens": {
 			"title": "Token Avatar",
@@ -1785,7 +1805,8 @@
 			"summer_games": "Sebagai gadis pemalu, banyak orang meragukan kemampuan Miyu untuk menjadi pesenam profesional. Namun bakat dan kerja kerasnya membuktikan mereka semua salah, dan kini ia siap menampilkan kemampuannya di ajang musim panas tahunan."
 		},
 		"shiina": {
-			"standard": "Shiina waktu kecil sering nonton idol di TV, dan sejak itu dia bermimpi jadi salah satunya. Mimpinya mulai jadi kenyataan begitu ia masuk SMA dan berhasil mendapatkan pekerjaan sebagai idol lokal di kotanya."
+			"standard": "Shiina waktu kecil sering nonton idol di TV, dan sejak itu dia bermimpi jadi salah satunya. Mimpinya mulai jadi kenyataan begitu ia masuk SMA dan berhasil mendapatkan pekerjaan sebagai idol lokal di kotanya.",
+			"MISSING-water_princess": "Shiina was scouted to perform a unique concert that felt magical. What she didn’t know was that it was actual magic cast by Miyu, who was helping a tribe of water spirits in need of a songstress water princess."
 		},
 		"mizuki": {
 			"standard": "Mizuki bekerja sebagai miko di sebuah kuil yang selalu ramai dikunjungi, membagikan berkah pada para pengunjung. Aneh saja, berkat yang ia berikan sering malah balik menguntungkan dirinya. Komugi juga sering mampir, kesal karena kuil Mizuki yang populer membuat kuil tempat Komugi berada makin terlupakan.",
@@ -1960,6 +1981,9 @@
 		},
 		"nyaka": {
 			"standard": "Awalnya, Nyaka merupakan unit pendukung otonom. Namun, setelah memperoleh kesadaran diri, ia meninggalkan peran tersebut dan memulai petualangan untuk menjelajahi alam semesta. Kini, ia bekerja bersama Hinase sebagai pendukungnya selama menjalankan berbagai operasi."
+		},
+		"tetsuro": {
+			"MISSING-standard": "Tetsuro always had a strong sense of justice and a short temper. This often landed him in trouble with authorities, from beating up bullies in school to delinquents in town. Because of this Tetsuro drifts from town to town taking on odd jobs."
 		}
 	},
 	"song_library": {
@@ -6900,5 +6924,9 @@
 			"not_on_day": "Penyelesaian Terlambat",
 			"no_plays": "Tidak Pernah Dimainkan"
 		}
+	},
+	"site": {
+		"MISSING-title": "AMQ - Anime Music Quiz",
+		"MISSING-description": "The #1 Anime Music Quiz game, play solo or with friends for free and explore an unlimited number of quizzes built from your anime lists."
 	}
 }
